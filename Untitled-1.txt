@@ -1,0 +1,2 @@
+SUPABASE_URL=https://your-real-project-url.supabase.co
+SUPABASE_KEY=your-real-anon-public-api-key
